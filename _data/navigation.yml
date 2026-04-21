@@ -1,0 +1,8 @@
+# Header navigation (blog, talks, teaching, and portfolio removed).
+
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "CV"
+    url: /cv/

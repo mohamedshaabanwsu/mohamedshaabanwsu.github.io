@@ -1,34 +1,43 @@
 ---
-layout: about
-title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+title: "About"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Ph.D. student in **Computer Science** at **Washington State University**, advised by Prof. Mohamed Elmahallawy. My research focuses on **privacy-preserving machine learning**, **federated learning**, and **large language models (LLMs)**, with an emphasis on **secure and efficient learning and adaptation** in distributed systems.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I work at the intersection of machine learning, cybersecurity, and trustworthy AI, with particular interest in **protecting sensitive data** while preserving **model utility** in deployment settings such as healthcare and finance. I am motivated by **scalable, practical** frameworks for **secure collaborative learning** under real-world privacy, robustness, and operational constraints.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+## News
+
+* **April 2026** — Our paper **[*SecureGate*: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs](https://arxiv.org/abs/2602.13529)** was **accepted** to the [**64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)**](https://2026.aclweb.org/). The work introduces a privacy-aware federated fine-tuning framework for LLMs with dual-adapter LoRA and token-level gating; preprint on [arXiv](https://arxiv.org/abs/2602.13529).
+* **April 2025** — Received the **Best Graduate Research Project Award** at the Showcase of Research and Creative Activities, Washington State University.
+
+## Research experience
+
+**Research Assistant**, Washington State University (2025–present)
+
+* Conduct research in machine learning with a focus on **large language models**, **privacy**, and **security**.
+* Review and synthesize literature to identify **research gaps**, risks, and promising directions.
+* Develop research ideas, **experimental pipelines**, and technical foundations through coursework and project-based work.
+
+## Mentoring experience
+
+**Graduate Research Mentor**, CySER Program (DoD VICEROY Initiative) — *Spring 2025*
+
+* Mentored undergraduate students on **security and trustworthiness** of machine learning systems.
+* Guided projects within a **federally funded cybersecurity** research program and supported research outputs.
+
+**Undergraduate Research Mentor**, Chancellor’s Summer Scholar Program (WSU) — *Summer 2025*
+
+* Supervised an undergraduate research project from **planning through final presentation**.
+* Supported **methodology**, experimentation, and clear communication of results.
+
+**Udacity Nanodegree Mentor** — *2017–2018*
+
+* Mentored students in **Android development**; provided one-on-one feedback and technical support.
+
+For a full list of publications and experience, see my [publications](/publications/) and [CV](/cv/) pages.

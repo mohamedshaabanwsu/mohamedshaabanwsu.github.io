@@ -1,0 +1,12 @@
+# If `jekyll serve` fails with Permission denied on _site (e.g. after another image wrote
+# _site as root), fix once: docker compose run --rm --user 0:0 jekyll-site chown -R 1000:1000 /usr/src/app/_site
+# Orphan old compose services: docker compose down --remove-orphans
+services:
+  jekyll-site:
+    image: jekyll-site
+    build: .
+    volumes: [ .:/usr/src/app ]
+    ports: [ 4000:4000 ]
+    user: 1000:1000
+    environment: [ JEKYLL_ENV=docker ]
+    command: jekyll serve -H 0.0.0.0 -w --config _config.yml,_config_docker.yml
